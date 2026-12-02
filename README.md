@@ -5,15 +5,19 @@ Rovo(로보) Windows 게임 녹화 앱의 설치 파일과 자동 업데이트�
 
 ## 설치
 
-1. [Releases](../../releases/latest)에서 `rovo-<버전>-win64.zip`을 받습니다.
-2. 원하는 폴더(예: `%LOCALAPPDATA%\Programs\Rovo`)에 풀고 `rovo.exe`를 실행합니다.
+1. [최신 릴리스](../../releases/latest)에서 **`rovo-<버전>-setup.exe`**를 받아 실행합니다.
+2. 관리자 권한 없이 `%LOCALAPPDATA%\Programs\Rovo`에 설치되고 시작 메뉴에 Rovo가 생깁니다.
 
-영상·클립은 `동영상\Rovo`, 설정과 보관함 DB는 `%APPDATA%\Rovo`에 저장되어 업데이트해도 바뀌지 않습니다.
+처음 실행할 때 Windows SmartScreen 경고가 뜨면 **추가 정보 → 실행**을 눌러 주세요.
+지우려면 Windows 설정 > 앱 > 설치된 앱에서 Rovo를 제거합니다.
+
+영상·클립은 `동영상\Rovo`, 설정과 보관함 DB는 `%APPDATA%\Rovo`에 저장되어 업데이트하거나 앱을 지워도 남습니다.
+설치 없이 쓰고 싶으면 `rovo-<버전>-win64.zip`을 원하는 폴더에 풀고 `rovo.exe`를 실행해도 됩니다.
 
 ## 자동 업데이트와 서명
 
 - 앱은 하루 한 번 최신 릴리스를 확인해 받아 두고, 다음에 실행할 때 적용합니다. 녹화·저장 중에는 설치하거나 재시작하지 않습니다.
-- 모든 패키지는 배포자 ed25519 키로 서명되어 있고(`.zip.sig`), 앱에 들어 있는 공개키로 확인되지 않으면 설치하지 않습니다.
+- 업데이트 패키지(`.zip`)는 배포자 ed25519 키로 서명되어 있고(`.zip.sig`), 앱에 들어 있는 공개키로 확인되지 않으면 설치하지 않습니다.
 
 공개키: `c8b7e408623bf0731d7a8c4e6eb05dbfebccaff3bfe8494fc0ca1d2c6f29d6eb`
 
